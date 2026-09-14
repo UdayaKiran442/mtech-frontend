@@ -15,7 +15,7 @@ export default async function CodebotChatMessages({ params }: { params: Promise<
         
     }
     return (
-        <div>
+        <div className="h-full min-h-0">
             <CodebotChatMessagesComponent codebotChatMessages={messagesResponse["codebotChatMessages"]}  />
         </div>
     )

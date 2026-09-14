@@ -23,11 +23,11 @@ export default async function ProtectedLayout({ children, params }: { children: 
         return (
           <>
             <UserHydrator user={userProfile} />
-            <div className="flex w-full ">
-              <div className="w-[20%] border-r border-border_primary">
+            <div className="flex h-screen w-full overflow-hidden">
+              <div className="h-full w-[20%] border-r border-border_primary">
                 <WorkspaceLayout workspaces={userWorkspaces.workspaces} activeWorkspace={activeWorkspace} />
               </div>
-              <div className="flex-1 w-3/4">
+              <div className="flex-1 min-h-0 min-w-0 w-3/4">
                 {children}
               </div>
             </div>

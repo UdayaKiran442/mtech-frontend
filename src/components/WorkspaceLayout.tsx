@@ -29,8 +29,8 @@ export function WorkspaceLayout({workspaces, activeWorkspace}: IWorkspaceLayoutP
     }
     const view = getActiveViewFromUrl();
     return (
-        <div>
-            <div className="bg-bg_primary w-full h-screen p-4 ">
+        <div className="h-full">
+            <div className="bg-bg_primary h-full w-full overflow-y-auto p-4">
                 {/* Workspace selection */}
                 <div>
                    <div className='flex gap-1 items-center w-fit cursor-pointer' onClick={() => setIsOpen(!isOpen)}  >
