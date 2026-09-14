@@ -223,3 +223,15 @@ export type ICodebotChat = {
 export type IFetchCodebotChatsResponseAPI = SuccessResponse & {
     codebotChats: ICodebotChat[];
 }
+
+export type ICodebotChatMessage = {
+    codebotMessageId: string;
+    codebotChatId: string;
+    prompt: string;
+    response: string;
+    createdAt: string;
+}
+
+export type IFetchCodebotChatMessagesResponseAPI = SuccessResponse & {
+    codebotChatMessages: ICodebotChatMessage[];
+}
