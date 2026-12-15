@@ -193,7 +193,19 @@ export type IRepoFile = {
 	filePath: string;
     createdAt: string;
     userId: string;
+    parsedRepoId: number
 };
+
+export type ISubModule = {
+    repoName: string;
+    branch: string;
+    subModuleName: string;
+    subModulePath: string;
+    moduleType: string;
+    createdAt: string;
+    userId: string;
+    parsedRepoId: number;
+}
 
 export type IKnowledgeBaseFile = {
     fileId: string;
@@ -208,6 +220,7 @@ export type ISearchFilesResponseAPI = SuccessResponse & {
     files: {
         repoFiles: IRepoFile[];
         knowledgeBaseFiles: IKnowledgeBaseFile[];
+        subModules: ISubModule[];
     }
 }
 

@@ -25,7 +25,8 @@ export function Codebot({ repositories, installationId, token, workspaceId }: { 
     const [query, setQuery] = useState("");
     const [searchResults, setSearchResults] = useState<ISearchFilesResponseAPI['files']>({
         knowledgeBaseFiles: [],
-        repoFiles: []
+        repoFiles: [],
+        subModules: []
     });
     // this is to keep track of the files selected from search, this will be sent to backend when user submits the query.
     const [selectedFiles, setSelectedFiles] = useState<SelectedFile[]>([]);
@@ -99,6 +100,7 @@ export function Codebot({ repositories, installationId, token, workspaceId }: { 
             setSearchResults({
                 repoFiles: [],
                 knowledgeBaseFiles: [],
+                subModules: []
             });
             return;
         }
@@ -110,6 +112,7 @@ export function Codebot({ repositories, installationId, token, workspaceId }: { 
             setSearchResults({
                 repoFiles: [],
                 knowledgeBaseFiles: [],
+                subModules: []
             });
             return;
         }
@@ -120,6 +123,7 @@ export function Codebot({ repositories, installationId, token, workspaceId }: { 
             setSearchResults({
                 repoFiles: [],
                 knowledgeBaseFiles: [],
+                subModules: []
             });
             return;
         }
@@ -167,6 +171,7 @@ export function Codebot({ repositories, installationId, token, workspaceId }: { 
         setSearchResults({
             repoFiles: [],
             knowledgeBaseFiles: [],
+            subModules: []
         });
     }
 
