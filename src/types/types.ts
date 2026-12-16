@@ -193,7 +193,8 @@ export type IRepoFile = {
 	filePath: string;
     createdAt: string;
     userId: string;
-    parsedRepoId: number
+    parsedRepoId: number;
+    owner: string;
 };
 
 export type ISubModule = {
@@ -205,6 +206,8 @@ export type ISubModule = {
     createdAt: string;
     userId: string;
     parsedRepoId: number;
+    workspaceId: string;
+    owner: string;
 }
 
 export type IKnowledgeBaseFile = {
