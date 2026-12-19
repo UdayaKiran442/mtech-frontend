@@ -198,6 +198,7 @@ export type IRepoFile = {
 };
 
 export type ISubModule = {
+    subModuleId: number;
     repoName: string;
     branch: string;
     subModuleName: string;
